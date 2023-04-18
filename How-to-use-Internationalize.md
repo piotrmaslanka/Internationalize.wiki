@@ -21,6 +21,6 @@ So either import the translation machinery before, or be ready for lots of:
 
 ```
 def define_me(text: str = None):
-    if text is None:
-        text = get_for('hello')
+    text = text or 'hello'
+    ...
 ```
