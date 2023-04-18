@@ -1,5 +1,9 @@
 Welcome to the Internationalize wiki!
+=====================================
 
+```
+pip install internationalize
+```
 
 Internationalize is a way to deal with applications requiring providing mapping of language => keyword by leaving those in a single pre-defined space. This allows for better cooperation with say a translator who doesn't have to track down multiple mappings that you've given and hunt for them across the code-base.
 
